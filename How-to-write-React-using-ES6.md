@@ -4,3 +4,4 @@ Demo:
 Reference:
 > http://babeljs.io/blog/2015/06/07/react-on-es6-plus/
 
+> https://facebook.github.io/react/blog/2015/01/27/react-v0.13.0-beta-1.html#es6-classes
